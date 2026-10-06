@@ -36,10 +36,7 @@ window.CONC = {
           "id": "mtq",
           "ac": "MTQ",
           "full": "Ministère des Transports du Québec",
-          "coms": [
-            "instance-strategique",
-            "imsdsl-comite-de-pilotage"
-          ]
+          "coms": []
         },
         {
           "id": "mfa",
@@ -407,6 +404,8 @@ window.CONC = {
           "full": "Coalition montréalaise des tables de quartier",
           "coms": [
             "comite-conjoint-sp-communautaire",
+            "instance-strategique",
+            "imsdsl-comite-de-pilotage",
             "imsdsl-comite-de-coordination",
             "pic",
             "gt-insecurite-alimentaire-du-csam",
